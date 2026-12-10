@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "minetimer",
+  "version": "${version}",
+  "name": "BoxHelper",
+  "description": "Таймери шахт і локацій для box PvP: читає таймер з action bar, стрілки до готових шахт, велике меню і мале HUD.",
+  "authors": ["you"],
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.minetimer.MineTimerMod"]
+  },
+  "mixins": ["minetimer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "sodium": "*"
+  }
+}
